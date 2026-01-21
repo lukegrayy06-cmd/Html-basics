@@ -1,0 +1,39 @@
+body{
+    background-color:white;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: medium;
+}
+h2{
+    text-align: center;
+    text-size-adjust: inherit;
+    text-transform:uppercase;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+#Form{
+    background-color:brown;
+    border:1px solid maroon ;
+    width: 300px;
+    margin: 10px auto;
+    padding:20px;
+
+}
+input,textarea{
+    width: 100%;
+    border:1px solid plum;
+    padding: 5ox;
+}
+label{
+    font-weight: bold;
+    display: block;
+}
+#Button{
+    background-color: aqua;
+    width: 100%;
+    color:black;
+    font-weight: bold;
+    padding: 5px;
+    cursor: pointer;
+}
+#Button:hover{
+    background-color:darkgreen;
+}

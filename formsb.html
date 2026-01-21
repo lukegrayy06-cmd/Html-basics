@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <style>
+        h2{
+            color:blue;
+            text-align: left;
+        }
+        form{
+            width:300px;
+            margin:10px;
+            
+            background-color: gray;
+        }
+        body{
+            background-color:bisque;
+        }
+    </style>
+</head>
+<body>
+    <h2>Student Registration Form</h2>
+    <form>
+        <fieldset>
+            <legend>Personal Details</legend>
+        <label>Full Name</label>
+        <input type="text" id="fname" required placeholder="Enter Name"><br><br>
+        <label for="Email">Email Address</label>
+        <input type="email" id="Email" required placeholder="Enter Email"><br><br>
+        <label for="Phone">Phone Number</label>
+        <input type="tel" id="Phone" required placeholder="Enter Tel"><br><br>
+        <label for="DOB">Date of Birth</label>
+        <input type="date" id="DOB" required placeholder="Enter date"><br><br>
+        <label>Gender:</label><br>
+        <label for="Male">Male</label>
+        <input type="radio" id="male" name="Gender"><br>
+        <label for="Female">Female</label>
+        <input type="radio" id="female" name="Gender"><br><br>
+        </fieldset>
+        <fieldset>
+            <legend>Academic information</legend>
+        <label for="course">course</label>
+        <select id="course">
+            <option value="Fullstack">Fullstack software development</option>
+            <option value="Cyber">Cyber security</option>
+            <option value="Datascience">Datascience</option>
+            <option value="AI">Artificial Intelligence</option>
+        </select><br>
+        <label for="file">upload file</label>
+        <input type="file" id="file" accept="image/*"><br>
+        <label for="terms">Accept terms and conditions</label>
+        <input type="Checkbox" id="terms"><br><br>
+        </fieldset>
+        <input type="submit" value="REGISTER">
+
+    </form>
+</body>
+</html>

@@ -1,0 +1,26 @@
+body{
+    background-color: aliceblue;
+    font-family: Arial;
+}
+h1{
+    color:blue;
+    text-decoration-line: underline;
+    text-align: center;
+}
+table{
+    width: 50%;
+    margin: 20px;
+}
+th{
+    color: brown;
+    background-color: black;
+    border-color: darkgreen;
+    border-style: double;
+}
+td{
+    color:chartreuse;
+    background-color: black;
+    border-color: darkgreen;
+    border-style: double;
+    font-family:'Times New Roman', Times, serif;
+}
